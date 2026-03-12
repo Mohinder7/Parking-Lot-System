@@ -1,4 +1,5 @@
 class ParkingSlot {
+
     private int slotNumber;
     private boolean isOccupied;
     private Vehicle vehicle;
